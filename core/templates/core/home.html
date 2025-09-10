@@ -1,0 +1,189 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero section">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="fade-in">Hi, I'm <span class="text-accent">BRYTO_DIGITALS</span></h1>
+        <h2 class="subtitle fade-in">Fullstack Developer</h2>
+        <p class="tagline fade-in">I create digital solutions that drive business growth with clean code and modern technologies.</p>
+        <div class="hero-buttons fade-in">
+          <a href="{% url 'portfolio' %}" class="btn btn-primary">View My Work</a>
+          <a href="{% url 'contact' %}" class="btn btn-secondary">Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-image slide-in-right">
+        <div class="image-placeholder">
+          <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+          </div>
+          <img src="{% static 'images/developer.jpg' %}" alt="Fullstack Developer" class="developer-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tech Stack Section -->
+<section class="tech-stack section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-left">Tech Stack</h2>
+    <div class="stack-container">
+      <div class="stack-category fade-in">
+        <h3>Frontend</h3>
+        <div class="stack-items">
+          <div class="stack-item">
+            <img src="{% static 'images/react.png' %}" alt="React">
+            <span>React/Next.js</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/javascript.jpg' %}" alt="JavaScript">
+            <span>JavaScript</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/html.png' %}" alt="HTML5">
+            <span>HTML5</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/css3.png' %}" alt="CSS3">
+            <span>CSS3</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="stack-category fade-in">
+        <h3>Backend</h3>
+        <div class="stack-items">
+          <div class="stack-item">
+            <img src="{% static 'images/django.png' %}" alt="Django">
+            <span>Django/DRF</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/python.png' %}" alt="Python">
+            <span>Python</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/node.png' %}" alt="Node.js">
+            <span>Node.js</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="stack-category fade-in">
+        <h3>Database & Tools</h3>
+        <div class="stack-items">
+          <div class="stack-item">
+            <img src="{% static 'images/postgre.png' %}" alt="PostgreSQL">
+            <span>PostgreSQL</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/supabase.jpeg' %}" alt="Supabase">
+            <span>Supabase</span>
+          </div>
+          <div class="stack-item">
+            <img src="{% static 'images/git.png' %}" alt="Git">
+            <span>Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Projects Section -->
+<section class="featured-projects section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-right">Featured Projects</h2>
+    <p class="section-subtitle text-center fade-in">Here are some of my recent projects that showcase my skills</p>
+    
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="{% static 'images/project1.jpg' %}" alt="E-Commerce Platform">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+              <a href="https://github.com/BRYTO324" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>E-Commerce Platform</h3>
+          <p>Full-featured online store with payment processing and inventory management.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Django</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="{% static 'images/project2.JPG' %}" alt="Task Management App">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+              <a href="https://github.com/BRYTO324" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Task Management App</h3>
+          <p>Collaborative task management application with real-time updates.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-card fade-in">
+        <div class="project-image">
+          <img src="{% static 'images/project3.PNG' %}" alt="Weather Dashboard">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+              <a href="https://github.com/BRYTO324" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Weather Dashboard</h3>
+          <p>Interactive weather application with forecasts and historical data.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Express</span>
+            <span class="tech-tag">OpenWeather API</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="text-center fade-in">
+      <a href="{% url 'portfolio' %}" class="btn btn-outline">View All Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section section">
+  <div class="container">
+    <div class="cta-content text-center fade-in">
+      <h2>Ready to bring your idea to life?</h2>
+      <p>Let's work together to create something amazing</p>
+      <a href="{% url 'contact' %}" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+
+{% endblock %}

@@ -1,0 +1,284 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- About Hero Section -->
+<section class="about-hero section">
+  <div class="container">
+    <div class="about-hero-content">
+      <div class="about-text fade-in">
+        <h1>About Me</h1>
+        <p class="intro">I'm a passionate fullstack developer with 5+ years of experience creating digital solutions that solve real-world problems.</p>
+        <p>My journey in web development started during my Computer Science studies, and I've been hooked ever since. I enjoy the entire process from concept to deployment, and I'm always eager to learn new technologies and methodologies.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="50">20+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="25">20+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="5">5+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image slide-in-right">
+        <div class="image-container">
+          <img src="{% static 'images/developer.jpg' %}" alt="John Doe" class="profile-img">
+          <div class="image-border"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-left">Technical Skills</h2>
+    
+    <div class="skills-container">
+      <div class="skills-category fade-in">
+        <h3>Frontend Development</h3>
+        <div class="skill">
+          <div class="skill-info">
+            <span>React/Next.js</span>
+            <span>95%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="95%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>JavaScript/TypeScript</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="90%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>HTML/CSS</span>
+            <span>98%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="98%"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="skills-category fade-in">
+        <h3>Backend Development</h3>
+        <div class="skill">
+          <div class="skill-info">
+            <span>Django/DRF</span>
+            <span>92%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="92%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>Python</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="90%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>Node.js/Express</span>
+            <span>85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="85%"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="skills-category fade-in">
+        <h3>Database & DevOps</h3>
+        <div class="skill">
+          <div class="skill-info">
+            <span>PostgreSQL</span>
+            <span>88%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="88%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>MongoDB</span>
+            <span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="80%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>AWS/Docker</span>
+            <span>75%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience & Education Section -->
+<section class="timeline-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-right">Experience & Education</h2>
+    
+    <div class="timeline">
+      <div class="timeline-item fade-in">
+        <div class="timeline-date">2015 - 2017</div>
+        <div class="timeline-content">
+          <h3>BSc Computer Science</h3>
+          <h4>Federal University Oye-Ekiti</h4>
+          <p>Graduated with honors. Specialized in web technologies and software engineering principles.</p>
+        </div>
+      </div>
+       <div class="timeline-item fade-in">
+        <div class="timeline-date">2017 - 2019</div>
+        <div class="timeline-content">
+          <h3>Frontend Developer</h3>
+          <h4>Web Creations Studio</h4>
+          <p>Created interactive user interfaces with React and implemented responsive designs for various clients across different industries.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-date">2019 - 2021</div>
+        <div class="timeline-content">
+          <h3>Fullstack Developer</h3>
+          <h4>Digital Solutions LLC</h4>
+          <p>Developed and maintained multiple client projects using modern web technologies. Collaborated with designers to implement responsive interfaces.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-date">2021 - Present</div>
+        <div class="timeline-content">
+          <h3>Senior Fullstack Developer</h3>
+          <h4>Tech Innovations Inc.</h4>
+          <p>Leading development of enterprise web applications using React and Django. Mentoring junior developers and implementing CI/CD pipelines.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications Section -->
+<section class="certifications-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-left">Certifications</h2>
+    
+    <div class="certifications-grid">
+      <div class="certification-card fade-in">
+        <div class="certification-icon">
+          <i class="fab fa-aws"></i>
+        </div>
+        <h3>AWS Certified Developer</h3>
+        <p>Amazon Web Services</p>
+        <span class="certification-date">2022</span>
+      </div>
+      
+      <div class="certification-card fade-in">
+        <div class="certification-icon">
+          <i class="fab fa-react"></i>
+        </div>
+        <h3>React Advanced Certification</h3>
+        <p>Meta</p>
+        <span class="certification-date">2021</span>
+      </div>
+      
+      <div class="certification-card fade-in">
+        <div class="certification-icon">
+          <i class="fab fa-python"></i>
+        </div>
+        <h3>Python Django Expert</h3>
+        <p>Django Software Foundation</p>
+        <span class="certification-date">2020</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section section">
+  <div class="container">
+    <div class="cta-content text-center fade-in">
+      <h2>Let's Work Together</h2>
+      <p>I'm always interested in new challenges and opportunities</p>
+      <a href="{% url 'contact' %}" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Animated counters
+document.addEventListener('DOMContentLoaded', function() {
+  const counters = document.querySelectorAll('.stat-number');
+  const speed = 200;
+  
+  counters.forEach(counter => {
+    const target = parseInt(counter.getAttribute('data-count'));
+    let count = 0;
+    
+    const updateCount = () => {
+      const increment = Math.ceil(target / speed);
+      
+      if (count < target) {
+        count += increment;
+        if (count > target) count = target;
+        counter.innerText = count;
+        setTimeout(updateCount, 1);
+      }
+    };
+    
+    // Start counting when element is in view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          updateCount();
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+    
+    observer.observe(counter);
+  });
+  
+  // Animate skill bars
+  const skillBars = document.querySelectorAll('.skill-progress');
+  
+  skillBars.forEach(bar => {
+    const width = bar.getAttribute('data-width');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          bar.style.width = width;
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+    
+    observer.observe(bar);
+  });
+});
+</script>
+{% endblock %}

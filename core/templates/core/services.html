@@ -1,0 +1,299 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Services Hero Section -->
+<section class="services-hero section">
+  <div class="container">
+    <div class="hero-content text-center fade-in">
+      <h1>My Services</h1>
+      <p class="subtitle">Comprehensive web development services to bring your ideas to life</p>
+    </div>
+  </div>
+</section>
+
+<!-- Services Grid -->
+<section class="services-grid-section section">
+  <div class="container">
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h3>Web Application Development</h3>
+        <p>Custom web applications built with modern frameworks like React and Django, tailored to your specific business needs.</p>
+        <ul class="service-features">
+          <li>Responsive Design</li>
+          <li>User Authentication</li>
+          <li>API Integration</li>
+          <li>Progressive Web Apps</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-server"></i>
+        </div>
+        <h3>API Development</h3>
+        <p>Robust RESTful API development with Django REST Framework or Node.js, ensuring secure and efficient data exchange.</p>
+        <ul class="service-features">
+          <li>RESTful Architecture</li>
+          <li>Authentication & Authorization</li>
+          <li>Rate Limiting</li>
+          <li>Comprehensive Documentation</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-database"></i>
+        </div>
+        <h3>Database Management</h3>
+        <p>Database design, optimization, and management using PostgreSQL, MySQL, or MongoDB for optimal performance.</p>
+        <ul class="service-features">
+          <li>Database Design</li>
+          <li>Query Optimization</li>
+          <li>Data Migration</li>
+          <li>Backup Strategies</li>
+        </ul>
+      </div>
+      
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <i class="fas fa-cloud-upload-alt"></i>
+        </div>
+        <h3>Deployment & DevOps</h3>
+        <p>Application deployment to cloud platforms with CI/CD pipelines, monitoring, and maintenance services.</p>
+        <ul class="service-features">
+          <li>Cloud Deployment (AWS, Heroku)</li>
+          <li>CI/CD Pipelines</li>
+          <li>Performance Monitoring</li>
+          <li>SSL Certificates</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section class="process-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-left">My Process</h2>
+    
+    <div class="process-steps">
+      <div class="process-step fade-in">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>Discovery & Planning</h3>
+          <p>Understanding your requirements, goals, and target audience to create a comprehensive project plan.</p>
+        </div>
+      </div>
+      
+      <div class="process-step fade-in">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>Design & Prototyping</h3>
+          <p>Creating wireframes and prototypes to visualize the final product and gather feedback.</p>
+        </div>
+      </div>
+      
+      <div class="process-step fade-in">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>Development</h3>
+          <p>Building the application using modern technologies and following best practices for code quality.</p>
+        </div>
+      </div>
+      
+      <div class="process-step fade-in">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h3>Testing & Deployment</h3>
+          <p>Rigorous testing across devices and browsers followed by deployment to production environment.</p>
+        </div>
+      </div>
+      
+      <div class="process-step fade-in">
+        <div class="step-number">05</div>
+        <div class="step-content">
+          <h3>Maintenance & Support</h3>
+          <p>Ongoing support, updates, and maintenance to ensure your application remains secure and up-to-date.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-right">What Clients Say</h2>
+    
+    <div class="testimonials-carousel">
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <p>"John delivered an exceptional e-commerce platform for our business. His attention to detail and technical expertise exceeded our expectations."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="{% static 'images/client1.PNG' %}" alt="Sarah Johnson">
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <p>CEO, Fashion Boutique</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <p>"Working with John was a great experience. He transformed our complex requirements into a user-friendly application that our team loves using daily."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="{% static 'images/client1.PNG' %}" alt="Michael Chen">
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <p>CTO, Tech Startup</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <p>"John's expertise in both frontend and backend development made him the perfect choice for our project. He delivered on time and within budget."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="{% static 'images/client1.PNG' %}" alt="Emily Rodriguez">
+            <div class="author-info">
+              <h4>Emily Rodriguez</h4>
+              <p>Marketing Director, Agency</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="carousel-controls">
+      <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="pricing-section section">
+  <div class="container">
+    <h2 class="section-title text-center slide-in-left">Pricing Options</h2>
+    
+    <div class="pricing-plans">
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <h3>Basic</h3>
+          <div class="price">$500</div>
+          <p>Perfect for small projects and startups</p>
+        </div>
+        <ul class="pricing-features">
+          <li>Up to 5 pages</li>
+          <li>Responsive Design</li>
+          <li>Basic SEO</li>
+          <li>1 Revision round</li>
+          <li>2 weeks delivery</li>
+        </ul>
+        <a href="{% url 'contact' %}" class="btn btn-outline">Get Started</a>
+      </div>
+      
+      <div class="pricing-card featured fade-in">
+        <div class="pricing-header">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Professional</h3>
+          <div class="price">$1,500</div>
+          <p>Ideal for growing businesses</p>
+        </div>
+        <ul class="pricing-features">
+          <li>Up to 10 pages</li>
+          <li>Custom Design</li>
+          <li>Advanced SEO</li>
+          <li>3 Revision rounds</li>
+          <li>CMS Integration</li>
+          <li>4 weeks delivery</li>
+        </ul>
+        <a href="{% url 'contact' %}" class="btn btn-primary">Get Started</a>
+      </div>
+      
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <h3>Enterprise</h3>
+          <div class="price">$3,000</div>
+          <p>For complex applications and large businesses</p>
+        </div>
+        <ul class="pricing-features">
+          <li>Unlimited pages</li>
+          <li>Custom Web Application</li>
+          <li>E-commerce Functionality</li>
+          <li>User Authentication</li>
+          <li>Database Integration</li>
+          <li>Ongoing Support</li>
+        </ul>
+        <a href="{% url 'contact' %}" class="btn btn-outline">Contact for Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section section">
+  <div class="container">
+    <div class="cta-content text-center fade-in">
+      <h2>Ready to start your project?</h2>
+      <p>Let's discuss your requirements and create a solution that fits your needs</p>
+      <a href="{% url 'contact' %}" class="btn btn-primary">Get a Free Quote</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Testimonials carousel functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const testimonialCards = document.querySelectorAll('.testimonial-card');
+  const prevButton = document.querySelector('.carousel-prev');
+  const nextButton = document.querySelector('.carousel-next');
+  let currentIndex = 0;
+  
+  // Show specific testimonial
+  function showTestimonial(index) {
+    testimonialCards.forEach(card => card.style.display = 'none');
+    testimonialCards[index].style.display = 'block';
+    currentIndex = index;
+  }
+  
+  // Show first testimonial initially
+  showTestimonial(0);
+  
+  // Next testimonial
+  nextButton.addEventListener('click', () => {
+    let nextIndex = currentIndex + 1;
+    if (nextIndex >= testimonialCards.length) nextIndex = 0;
+    showTestimonial(nextIndex);
+  });
+  
+  // Previous testimonial
+  prevButton.addEventListener('click', () => {
+    let prevIndex = currentIndex - 1;
+    if (prevIndex < 0) prevIndex = testimonialCards.length - 1;
+    showTestimonial(prevIndex);
+  });
+  
+  // Auto-rotate testimonials
+  setInterval(() => {
+    let nextIndex = currentIndex + 1;
+    if (nextIndex >= testimonialCards.length) nextIndex = 0;
+    showTestimonial(nextIndex);
+  }, 5000);
+});
+</script>
+{% endblock %}

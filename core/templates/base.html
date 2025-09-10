@@ -1,0 +1,151 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}BRYTO_DIGITALS | Fullstack Developer{% endblock %}</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" as="style" href="{% static 'css/main.css' %}">
+    <link rel="preload" as="script" href="{% static 'js/theme.js' %}">
+    <!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.ico' %}">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional Fullstack Developer specializing in React, Django, and PostgreSQL. Creating modern web applications with clean code and excellent user experience.">
+    <meta name="keywords" content="fullstack developer, web development, react, django, postgresql, portfolio">
+    <meta name="author" content="John Doe">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="John Doe | Fullstack Developer">
+    <meta property="og:description" content="Professional Fullstack Developer specializing in modern web technologies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.johndoe.com">
+    <meta property="og:image" content="{% static 'images/og-image.jpg' %}">
+    
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="{% url 'home' %}">BRYTO_DIGITALS</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="{% url 'home' %}" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'about' %}" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'portfolio' %}" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'services' %}" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'contact' %}" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon-light">☀</span>
+                        <span class="theme-icon-dark">🌙</span>
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <a href="/resume.pdf" class="nav-link cta-button" download>Download CV</a>
+                </li>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <a href="{% url 'home' %}">BRYTO_DIGITALS</a>
+        </div>
+        <p>Fullstack Developer creating digital solutions that drive business growth.</p>
+        <div class="footer-social">
+          <a href="https://www.fiverr.com/s/ak456mG?utm_source=CopyLink_Mobile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/BRYTO324" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://x.com/brukanod?s=21" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.behance.net/bryto_digitals" target="_blank" aria-label="Dribbble"><i class="fab fa-behance"></i></a>
+          <a href="tel:+2349167663117" aria-label="Dribbble"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="{% url 'home' %}">Home</a></li>
+          <li><a href="{% url 'about' %}">About</a></li>
+          <li><a href="{% url 'portfolio' %}">Portfolio</a></li>
+          <li><a href="{% url 'services' %}">Services</a></li>
+          <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="{% url 'services' %}#web-development">Web Development</a></li>
+          <li><a href="{% url 'services' %}#api-development">API Development</a></li>
+          <li><a href="{% url 'services' %}#database">Database Management</a></li>
+          <li><a href="{% url 'services' %}#devops">Deployment & DevOps</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <div class="footer-contact">
+          <p><i class="fas fa-envelope"></i> brytodigitals70@gmail.com</p>
+          <p><i class="fas fa-phone"></i> +(234) 91-6766-3117</p>
+          <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+        </div>
+        <a href="{% url 'contact' %}" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bryto_Digitals. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <!-- Scripts -->
+    <script src="{% static 'js/theme.js' %}"></script>
+    <script src="{% static 'js/navigation.js' %}"></script>
+    <script src="{% static 'js/animations.js' %}"></script>
+    
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

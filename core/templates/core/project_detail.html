@@ -1,0 +1,135 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ project.title }} | {{ config.site_name }}{% endblock %}
+
+{% block content %}
+<!-- Project Detail Hero -->
+<section class="project-detail-hero section">
+  <div class="container">
+    <div class="project-detail-content">
+      <div class="project-detail-text fade-in">
+        <h1>{{ project.title }}</h1>
+        <p class="project-type">{{ project.get_project_type_display }}</p>
+        <p class="project-description">{{ project.description }}</p>
+        <div class="project-actions">
+          {% if project.live_url %}
+          <a href="{{ project.live_url }}" target="_blank" class="btn btn-primary">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          {% endif %}
+          {% if project.github_url %}
+          <a href="{{ project.github_url }}" target="_blank" class="btn btn-outline">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          {% endif %}
+        </div>
+      </div>
+      <div class="project-detail-image slide-in-right">
+        {% if project.image %}
+        <img src="{{ project.image.url }}" alt="{{ project.image_alt|default:project.title }}">
+        {% else %}
+        <div class="project-image-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Project Image</p>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Project Details -->
+<section class="project-info-section section">
+  <div class="container">
+    <div class="project-info-grid">
+      <div class="project-details fade-in">
+        <h2>Project Details</h2>
+        {% if project.detailed_description %}
+        <div class="project-full-description">
+          {{ project.detailed_description|linebreaks }}
+        </div>
+        {% endif %}
+        
+        <div class="project-meta">
+          {% if project.completion_date %}
+          <div class="meta-item">
+            <span class="meta-label">Completed:</span>
+            <span class="meta-value">{{ project.completion_date|date:"F Y" }}</span>
+          </div>
+          {% endif %}
+          <div class="meta-item">
+            <span class="meta-label">Project Type:</span>
+            <span class="meta-value">{{ project.get_project_type_display }}</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="project-technologies slide-in-right">
+        <h2>Technologies Used</h2>
+        <div class="tech-tags">
+          {% for tech in project.technologies_list %}
+          <span class="tech-tag">{{ tech }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Projects -->
+{% if related_projects %}
+<section class="related-projects section">
+  <div class="container">
+    <h2 class="section-title text-center fade-in">Related Projects</h2>
+    <div class="projects-grid">
+      {% for project in related_projects %}
+      <div class="project-card fade-in">
+        <div class="project-image">
+          {% if project.image %}
+          <img src="{{ project.image.url }}" alt="{{ project.image_alt|default:project.title }}">
+          {% else %}
+          <div class="project-image-placeholder">
+            <i class="fas fa-image"></i>
+          </div>
+          {% endif %}
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="{% url 'project_detail' project.slug %}" class="project-link">
+                <i class="fas fa-eye"></i>
+              </a>
+              {% if project.live_url %}
+              <a href="{{ project.live_url }}" target="_blank" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>{{ project.title }}</h3>
+          <p>{{ project.description|truncatewords:20 }}</p>
+          <div class="project-tech">
+            {% for tech in project.technologies_list|slice:":3" %}
+            <span class="tech-tag">{{ tech }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Call to Action -->
+<section class="cta-section section">
+  <div class="container">
+    <div class="cta-content text-center fade-in">
+      <h2>Like what you see?</h2>
+      <p>Let's work together on your next project</p>
+      <a href="{% url 'contact' %}" class="btn btn-primary">Start a Project</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
